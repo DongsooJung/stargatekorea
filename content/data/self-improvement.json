@@ -3,13 +3,13 @@
   "rule": "Every page a visitor can land on must offer a next step inside the content, and that step must be measurable. The work is then ranked by money: every click is placed on the money path — read, free plan, paid offer considered, purchase intent — and a finding is worth what it costs to leave that money on the table. The completed order happens in the Korean store and by email, so the last step is external and is never counted here.",
   "dataQuality": "Every analytics read sends the Origin of this site. The service keeps one store per site, so a request without Origin answers with another Stargate site's data. Page views are recorded per path and clicks per path, action and destination. The revenue report reuses those same clicks, so no click is counted twice, and it states whether the data collected so far can settle the ranking at all.",
   "revenue": {
-    "updatedAt": "2026-11-28T04:45:29.823Z",
+    "updatedAt": "2026-11-29T03:45:56.419Z",
     "sufficiency": {
       "canRank": true,
       "moneyStepsMeasured": false,
       "provisional": true,
       "rankBasis": "early-funnel-clicks",
-      "reason": "Enough traffic to rank (1 path read 3 times or more), but no click has reached purchase intent yet, so the order of work is PROVISIONAL: it is built on the clicks that reached the paid offer, not on measured money.",
+      "reason": "Enough traffic to rank (2 paths read 3 times or more), but no click has reached purchase intent yet, so the order of work is PROVISIONAL: it is built on the clicks that reached the paid offer, not on measured money.",
       "nextStep": "Measure the money steps: send a click to the paid offer (US$7.07 PDF) and to the enquiry, then measure again."
     },
     "steps": [
@@ -52,7 +52,7 @@
     "totals": {
       "paths": 25,
       "pathsWithViews": 3,
-      "pathsWithReads": 1,
+      "pathsWithReads": 2,
       "clicks": 6,
       "revenueScore": 9,
       "activationClicks": 2,
@@ -61,48 +61,18 @@
       "orderClicks": 0
     }
   },
-  "openFindings": [],
+  "openFindings": [
+    {
+      "code": "revenue_no_intent",
+      "target": "/books/",
+      "kind": "funnel",
+      "views": 3,
+      "stage": "consideration",
+      "revenueImpact": 4.806,
+      "count": 2
+    }
+  ],
   "iterations": [
-    {
-      "date": "2026-11-22",
-      "pagesInScope": 45,
-      "pagesWithOffer": 45,
-      "pagesMissingOffer": 0,
-      "pagesUnmeasured": 0,
-      "pagesRevenueReady": 45,
-      "openFindings": 0,
-      "repaired": 0,
-      "guideViews": 2,
-      "guideClicks": 4,
-      "guidesWithViews": 1,
-      "guidesWithClicks": 1,
-      "revenueScore": 9,
-      "activationClicks": 2,
-      "considerationClicks": 2,
-      "revenueIntentClicks": 0,
-      "pathsWithReads": 0,
-      "streak": 22
-    },
-    {
-      "date": "2026-11-22",
-      "pagesInScope": 45,
-      "pagesWithOffer": 45,
-      "pagesMissingOffer": 0,
-      "pagesUnmeasured": 0,
-      "pagesRevenueReady": 45,
-      "openFindings": 0,
-      "repaired": 0,
-      "guideViews": 2,
-      "guideClicks": 4,
-      "guidesWithViews": 1,
-      "guidesWithClicks": 1,
-      "revenueScore": 9,
-      "activationClicks": 2,
-      "considerationClicks": 2,
-      "revenueIntentClicks": 0,
-      "pathsWithReads": 0,
-      "streak": 23
-    },
     {
       "date": "2026-11-22",
       "pagesInScope": 45,
@@ -662,9 +632,49 @@
       "revenueIntentClicks": 0,
       "pathsWithReads": 1,
       "streak": 51
+    },
+    {
+      "date": "2026-11-29",
+      "pagesInScope": 46,
+      "pagesWithOffer": 46,
+      "pagesMissingOffer": 0,
+      "pagesUnmeasured": 0,
+      "pagesRevenueReady": 46,
+      "openFindings": 1,
+      "repaired": 0,
+      "guideViews": 2,
+      "guideClicks": 4,
+      "guidesWithViews": 1,
+      "guidesWithClicks": 1,
+      "revenueScore": 9,
+      "activationClicks": 2,
+      "considerationClicks": 2,
+      "revenueIntentClicks": 0,
+      "pathsWithReads": 2,
+      "streak": 52
+    },
+    {
+      "date": "2026-11-29",
+      "pagesInScope": 46,
+      "pagesWithOffer": 46,
+      "pagesMissingOffer": 0,
+      "pagesUnmeasured": 0,
+      "pagesRevenueReady": 46,
+      "openFindings": 1,
+      "repaired": 0,
+      "guideViews": 2,
+      "guideClicks": 4,
+      "guidesWithViews": 1,
+      "guidesWithClicks": 1,
+      "revenueScore": 9,
+      "activationClicks": 2,
+      "considerationClicks": 2,
+      "revenueIntentClicks": 0,
+      "pathsWithReads": 2,
+      "streak": 53
     }
   ],
-  "today": "2026-11-28",
+  "today": "2026-11-29",
   "repaired": [],
-  "guideMetrics": "2026-11-28T04:45:29.721Z"
+  "guideMetrics": "2026-11-29T03:45:56.296Z"
 }
