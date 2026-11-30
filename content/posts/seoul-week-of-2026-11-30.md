@@ -1,6 +1,6 @@
 ---
-updated: "2026-11-16T09:00:00+09:00"
-title: "Seoul Week of November 30 – December 6, 2026"
+updated: "2026-11-30T09:00:00+09:00"
+title: "This Week in Seoul: November 30 – December 6, 2026"
 slug: "seoul-week-of-2026-11-30"
 date: 2026-11-16T09:00:00+09:00
 category: travel-korea
@@ -12,11 +12,11 @@ weekEnd: "2026-12-06"
 expires: "2026-12-06"
 eventCount: 1
 ---
-The official listing already includes the weeks ahead, so we publish this early. This roundup covers **November 30 – December 6, 2026**, and we update it when the organizer changes details.
+Every week we check the official Visit Seoul listing and turn it into a dated plan you can use. This one covers **November 30 – December 6, 2026**.
 
 Dates, hours and admission can change, so every entry below links to the organizer's own page. Confirm before you travel.
 
-## Official listings for the week
+## Official listings for this week
 
 - **[Korea Christmas Festival](https://english.visitseoul.net/events/2026KoreaChristmasFestival/ENPqjti55)** — November 16, 2026 – December 31, 2026
 
