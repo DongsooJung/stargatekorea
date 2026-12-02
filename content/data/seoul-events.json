@@ -5,9 +5,16 @@
     "url": "https://english.visitseoul.net/events"
   },
   "status": "ok",
-  "lastAttemptAt": "2026-12-01T11:53:48.960Z",
-  "lastSuccessAt": "2026-12-01T11:53:48.960Z",
+  "lastAttemptAt": "2026-12-02T18:15:51.478Z",
+  "lastSuccessAt": "2026-12-02T18:15:51.478Z",
   "events": [
+    {
+      "id": "ENPm1s2m9",
+      "title": "2026 Gangnam Eyes Media Winter Festa",
+      "url": "https://english.visitseoul.net/events/2026Gangnam-Eyes-Media-Winter-Festa/ENPm1s2m9",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-27"
+    },
     {
       "id": "ENPqjti55",
       "title": "Korea Christmas Festival",
