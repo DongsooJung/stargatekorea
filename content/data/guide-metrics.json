@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T03:58:38.227Z",
+  "updatedAt": "2026-12-07T04:18:21.035Z",
   "origin": "https://www.stargatekorea.net",
   "windowDays": 30,
   "source": "cloudflare",
@@ -190,6 +190,16 @@
       "verdict": "no-data",
       "action": "collect-data",
       "mergeCandidate": null
+    },
+    {
+      "path": "/seoul-week-of-2026-12-21/",
+      "kind": "week",
+      "views": 0,
+      "clicks": 0,
+      "labels": {},
+      "verdict": "no-data",
+      "action": "collect-data",
+      "mergeCandidate": null
     }
   ],
   "funnel": [
@@ -278,7 +288,7 @@
     }
   ],
   "totals": {
-    "guides": 18,
+    "guides": 19,
     "guideViews": 2,
     "guideClicks": 4,
     "guidesWithViews": 1,

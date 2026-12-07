@@ -1,6 +1,6 @@
 ---
-updated: "2026-12-03T09:00:00+09:00"
-title: "Seoul Week of December 7–13, 2026"
+updated: "2026-12-07T09:00:00+09:00"
+title: "This Week in Seoul: December 7–13, 2026"
 slug: "seoul-week-of-2026-12-07"
 date: 2026-11-23T09:00:00+09:00
 category: travel-korea
@@ -12,11 +12,11 @@ weekEnd: "2026-12-13"
 expires: "2026-12-13"
 eventCount: 2
 ---
-The official listing already includes the weeks ahead, so we publish this early. This roundup covers **December 7–13, 2026**, and we update it when the organizer changes details.
+Every week we check the official Visit Seoul listing and turn it into a dated plan you can use. This one covers **December 7–13, 2026**.
 
 Dates, hours and admission can change, so every entry below links to the organizer's own page. Confirm before you travel.
 
-## Official listings for the week
+## Official listings for this week
 
 - **[Korea Christmas Festival](https://english.visitseoul.net/events/2026KoreaChristmasFestival/ENPqjti55)** — November 16, 2026 – December 31, 2026
 - **[2026 Gangnam Eyes Media Winter Festa](https://english.visitseoul.net/events/2026Gangnam-Eyes-Media-Winter-Festa/ENPm1s2m9)** — Dec 3 – Dec 27, 2026
