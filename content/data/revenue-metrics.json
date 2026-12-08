@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-07T04:18:21.148Z",
+  "updatedAt": "2026-12-08T08:15:31.985Z",
   "origin": "https://www.stargatekorea.net",
   "windowDays": 30,
   "source": "guide-metrics",
-  "measuredAt": "2026-12-07T04:18:21.035Z",
+  "measuredAt": "2026-12-08T08:15:31.854Z",
   "rule": "A page is judged by money, not by traffic. Every click is placed on the money path — read, free plan, paid offer considered, purchase intent, order — and a page is a finding when it was read often enough to trust the reading and produced no step toward money. The completed order happens in the Korean store and by email, so the last step is external and is never counted here.",
   "dataQuality": "Every analytics read sends the Origin of this site. The service keeps one store per site, so a request without Origin answers with another Stargate site's data. This report reuses the views and click labels already collected for the guides, so no click is counted twice. Page views are recorded per path and clicks per path, action and destination.",
   "stages": [
@@ -416,18 +416,18 @@
     {
       "path": "/",
       "kind": "funnel",
-      "views": 20,
-      "clicks": 2,
+      "views": 30,
+      "clicks": 10,
       "stageClicks": {
         "attention": 0,
-        "activation": 1,
+        "activation": 9,
         "consideration": 1,
         "intent": 0,
         "revenue": 0,
         "unclassified": 0,
         "unclassifiedLabels": {}
       },
-      "revenueScore": 5,
+      "revenueScore": 13,
       "topStage": "consideration",
       "verdict": "consideration",
       "moneyStep": "consideration"
@@ -567,12 +567,12 @@
     }
   ],
   "funnel": {
-    "views": 25,
-    "clicks": 6,
-    "revenueScore": 9,
+    "views": 35,
+    "clicks": 14,
+    "revenueScore": 17,
     "stageClicks": {
       "attention": 0,
-      "activation": 2,
+      "activation": 10,
       "consideration": 2,
       "intent": 0,
       "revenue": 0
@@ -588,7 +588,7 @@
       {
         "id": "activation",
         "label": "Free plan used",
-        "clicks": 2,
+        "clicks": 10,
         "weight": 1,
         "external": false
       },
@@ -623,7 +623,7 @@
       {
         "from": "activation",
         "to": "consideration",
-        "ratio": 1
+        "ratio": 0.2
       },
       {
         "from": "consideration",
@@ -652,9 +652,9 @@
     "paths": 27,
     "pathsWithViews": 3,
     "pathsWithReads": 2,
-    "clicks": 6,
-    "revenueScore": 9,
-    "activationClicks": 2,
+    "clicks": 14,
+    "revenueScore": 17,
+    "activationClicks": 10,
     "considerationClicks": 2,
     "revenueIntentClicks": 0,
     "orderClicks": 0
