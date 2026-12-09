@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T08:15:31.854Z",
+  "updatedAt": "2026-12-09T07:42:49.564Z",
   "origin": "https://www.stargatekorea.net",
   "windowDays": 30,
   "source": "cloudflare",
@@ -206,13 +206,13 @@
     {
       "path": "/",
       "kind": "funnel",
-      "views": 30,
-      "clicks": 10,
+      "views": 31,
+      "clicks": 14,
       "labels": {
-        "checklist_download": 2,
-        "plan_download": 2,
-        "plan_pdf_download": 2,
-        "plan_shared": 2,
+        "checklist_download": 3,
+        "plan_download": 3,
+        "plan_pdf_download": 3,
+        "plan_shared": 3,
         "matched_book_open": 1,
         "route_generated": 1
       },
