@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-09T07:42:49.686Z",
+  "updatedAt": "2026-12-10T11:18:40.631Z",
   "origin": "https://www.stargatekorea.net",
   "windowDays": 30,
   "source": "guide-metrics",
-  "measuredAt": "2026-12-09T07:42:49.564Z",
+  "measuredAt": "2026-12-10T11:18:40.494Z",
   "rule": "A page is judged by money, not by traffic. Every click is placed on the money path — read, free plan, paid offer considered, purchase intent, order — and a page is a finding when it was read often enough to trust the reading and produced no step toward money. The completed order happens in the Korean store and by email, so the last step is external and is never counted here.",
   "dataQuality": "Every analytics read sends the Origin of this site. The service keeps one store per site, so a request without Origin answers with another Stargate site's data. This report reuses the views and click labels already collected for the guides, so no click is counted twice. Page views are recorded per path and clicks per path, action and destination.",
   "stages": [
@@ -416,7 +416,7 @@
     {
       "path": "/",
       "kind": "funnel",
-      "views": 31,
+      "views": 37,
       "clicks": 14,
       "stageClicks": {
         "attention": 0,
@@ -511,21 +511,21 @@
     {
       "path": "/books/",
       "kind": "funnel",
-      "views": 3,
-      "clicks": 0,
+      "views": 5,
+      "clicks": 1,
       "stageClicks": {
         "attention": 0,
         "activation": 0,
-        "consideration": 0,
+        "consideration": 1,
         "intent": 0,
         "revenue": 0,
         "unclassified": 0,
         "unclassifiedLabels": {}
       },
-      "revenueScore": 0,
-      "topStage": null,
-      "verdict": "read-not-acting",
-      "moneyStep": "attention"
+      "revenueScore": 4.5,
+      "topStage": "consideration",
+      "verdict": "consideration",
+      "moneyStep": "consideration"
     },
     {
       "path": "/custom-guide/",
@@ -567,13 +567,13 @@
     }
   ],
   "funnel": {
-    "views": 36,
-    "clicks": 18,
-    "revenueScore": 21,
+    "views": 44,
+    "clicks": 19,
+    "revenueScore": 25.5,
     "stageClicks": {
       "attention": 0,
       "activation": 14,
-      "consideration": 2,
+      "consideration": 3,
       "intent": 0,
       "revenue": 0
     },
@@ -595,7 +595,7 @@
       {
         "id": "consideration",
         "label": "Paid offer considered",
-        "clicks": 2,
+        "clicks": 3,
         "weight": 3,
         "external": false
       },
@@ -623,7 +623,7 @@
       {
         "from": "activation",
         "to": "consideration",
-        "ratio": 0.143
+        "ratio": 0.214
       },
       {
         "from": "consideration",
@@ -637,25 +637,16 @@
       }
     ]
   },
-  "findings": [
-    {
-      "code": "revenue_no_intent",
-      "target": "/books/",
-      "kind": "funnel",
-      "views": 3,
-      "stage": "consideration",
-      "revenueImpact": 4.806
-    }
-  ],
+  "findings": [],
   "watch": [],
   "totals": {
     "paths": 27,
     "pathsWithViews": 3,
     "pathsWithReads": 2,
-    "clicks": 18,
-    "revenueScore": 21,
+    "clicks": 19,
+    "revenueScore": 25.5,
     "activationClicks": 14,
-    "considerationClicks": 2,
+    "considerationClicks": 3,
     "revenueIntentClicks": 0,
     "orderClicks": 0
   },

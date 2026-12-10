@@ -5,9 +5,16 @@
     "url": "https://english.visitseoul.net/events"
   },
   "status": "ok",
-  "lastAttemptAt": "2026-12-09T07:42:40.429Z",
-  "lastSuccessAt": "2026-12-09T07:42:40.429Z",
+  "lastAttemptAt": "2026-12-10T11:18:31.112Z",
+  "lastSuccessAt": "2026-12-10T11:18:31.112Z",
   "events": [
+    {
+      "id": "ENPy200ed",
+      "title": "2026 Next Creative : SEOUL",
+      "url": "https://english.visitseoul.net/events/2026-Next-Creative-SEOUL/ENPy200ed",
+      "startDate": "2026-12-10",
+      "endDate": "2026-12-13"
+    },
     {
       "id": "ENPm1s2m9",
       "title": "2026 Gangnam Eyes Media Winter Festa",
