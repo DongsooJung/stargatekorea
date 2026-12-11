@@ -5,8 +5,8 @@
     "url": "https://english.visitseoul.net/events"
   },
   "status": "ok",
-  "lastAttemptAt": "2026-12-10T11:18:31.112Z",
-  "lastSuccessAt": "2026-12-10T11:18:31.112Z",
+  "lastAttemptAt": "2026-12-11T12:04:07.903Z",
+  "lastSuccessAt": "2026-12-11T12:04:07.903Z",
   "events": [
     {
       "id": "ENPy200ed",
@@ -28,6 +28,20 @@
       "url": "https://english.visitseoul.net/events/2026KoreaChristmasFestival/ENPqjti55",
       "startDate": "2026-11-16",
       "endDate": "2026-12-31"
+    },
+    {
+      "id": "ENP0rc1ic",
+      "title": "2026 Gwanghwamun Market",
+      "url": "https://english.visitseoul.net/events/2026GwanghwamunMarket/ENP0rc1ic",
+      "startDate": "2026-12-11",
+      "endDate": "2027-01-10"
+    },
+    {
+      "id": "ENPi0rhml",
+      "title": "2026 Seoul Lantern Festival",
+      "url": "https://english.visitseoul.net/events/2026SeoulLanternFestival/ENPi0rhml",
+      "startDate": "2026-12-11",
+      "endDate": "2027-01-31"
     }
   ]
 }
