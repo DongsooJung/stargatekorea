@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-13T10:00:02.548Z",
+  "updatedAt": "2026-12-14T10:47:40.634Z",
   "origin": "https://www.stargatekorea.net",
   "windowDays": 30,
   "source": "guide-metrics",
-  "measuredAt": "2026-12-13T10:00:02.400Z",
+  "measuredAt": "2026-12-14T10:47:40.480Z",
   "rule": "A page is judged by money, not by traffic. Every click is placed on the money path — read, free plan, paid offer considered, purchase intent, order — and a page is a finding when it was read often enough to trust the reading and produced no step toward money. The completed order happens in the Korean store and by email, so the last step is external and is never counted here.",
   "dataQuality": "Every analytics read sends the Origin of this site. The service keeps one store per site, so a request without Origin answers with another Stargate site's data. This report reuses the views and click labels already collected for the guides, so no click is counted twice. Page views are recorded per path and clicks per path, action and destination.",
   "stages": [
@@ -414,9 +414,28 @@
       "moneyStep": "attention"
     },
     {
+      "path": "/seoul-week-of-2026-12-28/",
+      "kind": "week",
+      "views": 0,
+      "clicks": 0,
+      "stageClicks": {
+        "attention": 0,
+        "activation": 0,
+        "consideration": 0,
+        "intent": 0,
+        "revenue": 0,
+        "unclassified": 0,
+        "unclassifiedLabels": {}
+      },
+      "revenueScore": 0,
+      "topStage": null,
+      "verdict": "no-data",
+      "moneyStep": "attention"
+    },
+    {
       "path": "/",
       "kind": "funnel",
-      "views": 37,
+      "views": 38,
       "clicks": 14,
       "stageClicks": {
         "attention": 0,
@@ -567,7 +586,7 @@
     }
   ],
   "funnel": {
-    "views": 44,
+    "views": 45,
     "clicks": 19,
     "revenueScore": 25.5,
     "stageClicks": {
@@ -640,7 +659,7 @@
   "findings": [],
   "watch": [],
   "totals": {
-    "paths": 27,
+    "paths": 28,
     "pathsWithViews": 3,
     "pathsWithReads": 2,
     "clicks": 19,
