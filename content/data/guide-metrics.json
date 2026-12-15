@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T10:47:40.480Z",
+  "updatedAt": "2026-12-15T16:50:47.187Z",
   "origin": "https://www.stargatekorea.net",
   "windowDays": 30,
   "source": "cloudflare",
@@ -216,7 +216,7 @@
     {
       "path": "/",
       "kind": "funnel",
-      "views": 38,
+      "views": 43,
       "clicks": 14,
       "labels": {
         "checklist_download": 3,
