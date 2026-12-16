@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:50:47.187Z",
+  "updatedAt": "2026-12-16T10:12:56.947Z",
   "origin": "https://www.stargatekorea.net",
   "windowDays": 30,
   "source": "cloudflare",
@@ -216,7 +216,7 @@
     {
       "path": "/",
       "kind": "funnel",
-      "views": 43,
+      "views": 44,
       "clicks": 14,
       "labels": {
         "checklist_download": 3,
@@ -273,7 +273,7 @@
     {
       "path": "/books/",
       "kind": "funnel",
-      "views": 5,
+      "views": 6,
       "clicks": 1,
       "labels": {
         "book_sample_download": 1
