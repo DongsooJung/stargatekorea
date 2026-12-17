@@ -5,8 +5,8 @@
     "url": "https://english.visitseoul.net/events"
   },
   "status": "ok",
-  "lastAttemptAt": "2026-12-16T10:12:46.778Z",
-  "lastSuccessAt": "2026-12-16T10:12:46.778Z",
+  "lastAttemptAt": "2026-12-17T03:17:29.312Z",
+  "lastSuccessAt": "2026-12-17T03:17:29.312Z",
   "events": [
     {
       "id": "ENPcjbcdl",
@@ -14,6 +14,13 @@
       "url": "https://english.visitseoul.net/events/2026TheSoolGallery/ENPcjbcdl",
       "startDate": "2026-12-11",
       "endDate": "2026-12-25"
+    },
+    {
+      "id": "ENP4vpsb4",
+      "title": "Seoul Light DDP 2026 Winter",
+      "url": "https://english.visitseoul.net/events/SeoulLightDDP2026Winter/ENP4vpsb4",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-31"
     },
     {
       "id": "ENPm1s2m9",
