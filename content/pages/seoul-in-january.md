@@ -4,7 +4,7 @@ slug: seoul-in-january
 excerpt: "January is Seoul's coldest, clearest month, with dry air, short days and Lunar New Year usually changing travel plans. A practical guide to the month."
 category: travel-korea
 feed: true
-updated: "2026-12-11T09:00:00+09:00"
+updated: "2026-12-18T09:00:00+09:00"
 ---
 
 *Editorial guide · Updated November 15, 2026*
@@ -16,6 +16,7 @@ January is one of Seoul's coldest and clearest months. Days are short, the air i
 
 - **[2026 Gwanghwamun Market](https://english.visitseoul.net/events/2026GwanghwamunMarket/ENP0rc1ic)** — December 11, 2026 – January 10, 2027
 - **[2026 Seoul Lantern Festival](https://english.visitseoul.net/events/2026SeoulLanternFestival/ENPi0rhml)** — December 11, 2026 – January 31, 2027
+- **[SEOUL ON ICE 2026–2027 (Seoul Plaza Ice Skating Rink)](https://english.visitseoul.net/events/SEOUL-ON-ICE2026%E2%80%932027/ENPgq7ezz)** — December 18, 2026 – February 9, 2027
 
 Official listings only. Confirm hours, admission and any booking with the organizer.
 <!-- /factory:month-events -->

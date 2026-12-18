@@ -5,8 +5,8 @@
     "url": "https://english.visitseoul.net/events"
   },
   "status": "ok",
-  "lastAttemptAt": "2026-12-17T03:17:29.312Z",
-  "lastSuccessAt": "2026-12-17T03:17:29.312Z",
+  "lastAttemptAt": "2026-12-18T02:23:16.088Z",
+  "lastSuccessAt": "2026-12-18T02:23:16.088Z",
   "events": [
     {
       "id": "ENPcjbcdl",
@@ -21,6 +21,13 @@
       "url": "https://english.visitseoul.net/events/SeoulLightDDP2026Winter/ENP4vpsb4",
       "startDate": "2026-12-17",
       "endDate": "2026-12-31"
+    },
+    {
+      "id": "ENPgq7ezz",
+      "title": "SEOUL ON ICE 2026–2027 (Seoul Plaza Ice Skating Rink)",
+      "url": "https://english.visitseoul.net/events/SEOUL-ON-ICE2026%E2%80%932027/ENPgq7ezz",
+      "startDate": "2026-12-18",
+      "endDate": "2027-02-09"
     },
     {
       "id": "ENPm1s2m9",

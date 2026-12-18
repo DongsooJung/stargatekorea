@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-17T09:00:00+09:00"
+updated: "2026-12-18T09:00:00+09:00"
 title: "Seoul Week of December 21–27, 2026"
 slug: "seoul-week-of-2026-12-21"
 date: 2026-12-07T09:00:00+09:00
@@ -10,7 +10,7 @@ generated: weekly
 weekStart: "2026-12-21"
 weekEnd: "2026-12-27"
 expires: "2026-12-27"
-eventCount: 6
+eventCount: 7
 ---
 The official listing already includes the weeks ahead, so we publish this early. This roundup covers **December 21–27, 2026**, and we update it when the organizer changes details.
 
@@ -24,6 +24,7 @@ Dates, hours and admission can change, so every entry below links to the organiz
 - **[2026 Gwanghwamun Market](https://english.visitseoul.net/events/2026GwanghwamunMarket/ENP0rc1ic)** — December 11, 2026 – January 10, 2027
 - **[2026 Seoul Lantern Festival](https://english.visitseoul.net/events/2026SeoulLanternFestival/ENPi0rhml)** — December 11, 2026 – January 31, 2027
 - **[Seoul Light DDP 2026 Winter](https://english.visitseoul.net/events/SeoulLightDDP2026Winter/ENP4vpsb4)** — Dec 17 – Dec 31, 2026
+- **[SEOUL ON ICE 2026–2027 (Seoul Plaza Ice Skating Rink)](https://english.visitseoul.net/events/SEOUL-ON-ICE2026%E2%80%932027/ENPgq7ezz)** — December 18, 2026 – February 9, 2027
 
 ## How to fit them into a short trip
 
