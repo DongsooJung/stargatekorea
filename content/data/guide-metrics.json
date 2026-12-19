@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T02:23:24.742Z",
+  "updatedAt": "2026-12-19T02:15:28.819Z",
   "origin": "https://www.stargatekorea.net",
   "windowDays": 30,
   "source": "cloudflare",
@@ -109,7 +109,7 @@
     {
       "path": "/seoul-in-november/",
       "kind": "month",
-      "views": 2,
+      "views": 3,
       "clicks": 4,
       "labels": {
         "page_book_open": 1,
@@ -216,14 +216,15 @@
     {
       "path": "/",
       "kind": "funnel",
-      "views": 44,
-      "clicks": 14,
+      "views": 45,
+      "clicks": 16,
       "labels": {
+        "plan_pdf_download": 4,
         "checklist_download": 3,
         "plan_download": 3,
-        "plan_pdf_download": 3,
         "plan_shared": 3,
         "matched_book_open": 1,
+        "plan_print": 1,
         "route_generated": 1
       },
       "verdict": "working",
@@ -305,7 +306,7 @@
   ],
   "totals": {
     "guides": 20,
-    "guideViews": 2,
+    "guideViews": 3,
     "guideClicks": 4,
     "guidesWithViews": 1,
     "guidesWithClicks": 1
