@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-20T01:57:26.551Z",
+  "updatedAt": "2026-12-21T02:11:07.511Z",
   "origin": "https://www.stargatekorea.net",
   "windowDays": 30,
   "source": "guide-metrics",
-  "measuredAt": "2026-12-20T01:57:26.424Z",
+  "measuredAt": "2026-12-21T02:11:07.369Z",
   "rule": "A page is judged by money, not by traffic. Every click is placed on the money path — read, free plan, paid offer considered, purchase intent, order — and a page is a finding when it was read often enough to trust the reading and produced no step toward money. The completed order happens in the Korean store and by email, so the last step is external and is never counted here.",
   "dataQuality": "Every analytics read sends the Origin of this site. The service keeps one store per site, so a request without Origin answers with another Stargate site's data. This report reuses the views and click labels already collected for the guides, so no click is counted twice. Page views are recorded per path and clicks per path, action and destination.",
   "stages": [
@@ -242,7 +242,7 @@
     {
       "path": "/seoul-in-november/",
       "kind": "month",
-      "views": 3,
+      "views": 1,
       "clicks": 4,
       "stageClicks": {
         "attention": 0,
@@ -264,21 +264,21 @@
     {
       "path": "/seoul-in-december/",
       "kind": "month",
-      "views": 0,
-      "clicks": 0,
+      "views": 5,
+      "clicks": 3,
       "stageClicks": {
         "attention": 0,
         "activation": 0,
-        "consideration": 0,
+        "consideration": 3,
         "intent": 0,
         "revenue": 0,
         "unclassified": 0,
         "unclassifiedLabels": {}
       },
-      "revenueScore": 0,
-      "topStage": null,
-      "verdict": "no-data",
-      "moneyStep": "attention"
+      "revenueScore": 9,
+      "topStage": "consideration",
+      "verdict": "consideration",
+      "moneyStep": "consideration"
     },
     {
       "path": "/seoul-week-of-2026-11-09/",
@@ -433,6 +433,25 @@
       "moneyStep": "attention"
     },
     {
+      "path": "/seoul-week-of-2027-01-04/",
+      "kind": "week",
+      "views": 0,
+      "clicks": 0,
+      "stageClicks": {
+        "attention": 0,
+        "activation": 0,
+        "consideration": 0,
+        "intent": 0,
+        "revenue": 0,
+        "unclassified": 0,
+        "unclassifiedLabels": {}
+      },
+      "revenueScore": 0,
+      "topStage": null,
+      "verdict": "no-data",
+      "moneyStep": "attention"
+    },
+    {
       "path": "/",
       "kind": "funnel",
       "views": 45,
@@ -530,7 +549,7 @@
     {
       "path": "/books/",
       "kind": "funnel",
-      "views": 6,
+      "views": 5,
       "clicks": 1,
       "stageClicks": {
         "attention": 0,
@@ -586,13 +605,13 @@
     }
   ],
   "funnel": {
-    "views": 54,
-    "clicks": 21,
-    "revenueScore": 27.5,
+    "views": 56,
+    "clicks": 24,
+    "revenueScore": 36.5,
     "stageClicks": {
       "attention": 0,
       "activation": 16,
-      "consideration": 3,
+      "consideration": 6,
       "intent": 0,
       "revenue": 0
     },
@@ -614,7 +633,7 @@
       {
         "id": "consideration",
         "label": "Paid offer considered",
-        "clicks": 3,
+        "clicks": 6,
         "weight": 3,
         "external": false
       },
@@ -642,7 +661,7 @@
       {
         "from": "activation",
         "to": "consideration",
-        "ratio": 0.188
+        "ratio": 0.375
       },
       {
         "from": "consideration",
@@ -659,13 +678,13 @@
   "findings": [],
   "watch": [],
   "totals": {
-    "paths": 28,
-    "pathsWithViews": 3,
+    "paths": 29,
+    "pathsWithViews": 4,
     "pathsWithReads": 3,
-    "clicks": 21,
-    "revenueScore": 27.5,
+    "clicks": 24,
+    "revenueScore": 36.5,
     "activationClicks": 16,
-    "considerationClicks": 3,
+    "considerationClicks": 6,
     "revenueIntentClicks": 0,
     "orderClicks": 0
   },
