@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-21T02:11:07.511Z",
+  "updatedAt": "2026-12-22T03:56:51.182Z",
   "origin": "https://www.stargatekorea.net",
   "windowDays": 30,
   "source": "guide-metrics",
-  "measuredAt": "2026-12-21T02:11:07.369Z",
+  "measuredAt": "2026-12-22T03:56:51.026Z",
   "rule": "A page is judged by money, not by traffic. Every click is placed on the money path — read, free plan, paid offer considered, purchase intent, order — and a page is a finding when it was read often enough to trust the reading and produced no step toward money. The completed order happens in the Korean store and by email, so the last step is external and is never counted here.",
   "dataQuality": "Every analytics read sends the Origin of this site. The service keeps one store per site, so a request without Origin answers with another Stargate site's data. This report reuses the views and click labels already collected for the guides, so no click is counted twice. Page views are recorded per path and clicks per path, action and destination.",
   "stages": [
@@ -147,21 +147,21 @@
     {
       "path": "/seoul-in-june/",
       "kind": "month",
-      "views": 0,
-      "clicks": 0,
+      "views": 1,
+      "clicks": 1,
       "stageClicks": {
         "attention": 0,
         "activation": 0,
-        "consideration": 0,
+        "consideration": 1,
         "intent": 0,
         "revenue": 0,
         "unclassified": 0,
         "unclassifiedLabels": {}
       },
-      "revenueScore": 0,
-      "topStage": null,
-      "verdict": "no-data",
-      "moneyStep": "attention"
+      "revenueScore": 3,
+      "topStage": "consideration",
+      "verdict": "consideration",
+      "moneyStep": "consideration"
     },
     {
       "path": "/seoul-in-july/",
@@ -454,7 +454,7 @@
     {
       "path": "/",
       "kind": "funnel",
-      "views": 45,
+      "views": 44,
       "clicks": 16,
       "stageClicks": {
         "attention": 0,
@@ -549,21 +549,21 @@
     {
       "path": "/books/",
       "kind": "funnel",
-      "views": 5,
-      "clicks": 1,
+      "views": 6,
+      "clicks": 2,
       "stageClicks": {
         "attention": 0,
         "activation": 0,
         "consideration": 1,
-        "intent": 0,
+        "intent": 1,
         "revenue": 0,
         "unclassified": 0,
         "unclassifiedLabels": {}
       },
-      "revenueScore": 4.5,
-      "topStage": "consideration",
-      "verdict": "consideration",
-      "moneyStep": "consideration"
+      "revenueScore": 12,
+      "topStage": "intent",
+      "verdict": "intent",
+      "moneyStep": "intent"
     },
     {
       "path": "/custom-guide/",
@@ -605,14 +605,14 @@
     }
   ],
   "funnel": {
-    "views": 56,
-    "clicks": 24,
-    "revenueScore": 36.5,
+    "views": 57,
+    "clicks": 26,
+    "revenueScore": 47,
     "stageClicks": {
       "attention": 0,
       "activation": 16,
-      "consideration": 6,
-      "intent": 0,
+      "consideration": 7,
+      "intent": 1,
       "revenue": 0
     },
     "steps": [
@@ -633,14 +633,14 @@
       {
         "id": "consideration",
         "label": "Paid offer considered",
-        "clicks": 6,
+        "clicks": 7,
         "weight": 3,
         "external": false
       },
       {
         "id": "intent",
         "label": "Purchase intent",
-        "clicks": 0,
+        "clicks": 1,
         "weight": 5,
         "external": false
       },
@@ -661,17 +661,17 @@
       {
         "from": "activation",
         "to": "consideration",
-        "ratio": 0.375
+        "ratio": 0.438
       },
       {
         "from": "consideration",
         "to": "intent",
-        "ratio": 0
+        "ratio": 0.143
       },
       {
         "from": "intent",
         "to": "revenue",
-        "ratio": null
+        "ratio": 0
       }
     ]
   },
@@ -679,22 +679,22 @@
   "watch": [],
   "totals": {
     "paths": 29,
-    "pathsWithViews": 4,
+    "pathsWithViews": 5,
     "pathsWithReads": 3,
-    "clicks": 24,
-    "revenueScore": 36.5,
+    "clicks": 26,
+    "revenueScore": 47,
     "activationClicks": 16,
-    "considerationClicks": 6,
-    "revenueIntentClicks": 0,
+    "considerationClicks": 7,
+    "revenueIntentClicks": 1,
     "orderClicks": 0
   },
   "notes": "Views and clicks under /probe-* paths and under the labels probe_* on 2026-11-21 are diagnostic probes, not visitor activity. This site's store was empty before that date, so those records are the baseline.",
   "sufficiency": {
     "canRank": true,
-    "moneyStepsMeasured": false,
-    "provisional": true,
-    "rankBasis": "early-funnel-clicks",
-    "reason": "Enough traffic to rank (3 paths read 3 times or more), but no click has reached purchase intent yet, so the order of work is PROVISIONAL: it is built on the clicks that reached the paid offer, not on measured money.",
-    "nextStep": "Measure the money steps: send a click to the paid offer (US$7.07 PDF) and to the enquiry, then measure again."
+    "moneyStepsMeasured": true,
+    "provisional": false,
+    "rankBasis": "money-steps",
+    "reason": "1 click reached purchase intent, so the order of work is settled by measured money steps.",
+    "nextStep": "Keep the money steps in view and work on the weakest step of the funnel."
   }
 }

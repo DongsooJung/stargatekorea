@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T02:11:07.369Z",
+  "updatedAt": "2026-12-22T03:56:51.026Z",
   "origin": "https://www.stargatekorea.net",
   "windowDays": 30,
   "source": "cloudflare",
@@ -59,11 +59,13 @@
     {
       "path": "/seoul-in-june/",
       "kind": "month",
-      "views": 0,
-      "clicks": 0,
-      "labels": {},
-      "verdict": "no-data",
-      "action": "collect-data",
+      "views": 1,
+      "clicks": 1,
+      "labels": {
+        "page_book_open": 1
+      },
+      "verdict": "working",
+      "action": "keep-separate",
       "mergeCandidate": null
     },
     {
@@ -228,7 +230,7 @@
     {
       "path": "/",
       "kind": "funnel",
-      "views": 45,
+      "views": 44,
       "clicks": 16,
       "labels": {
         "plan_pdf_download": 4,
@@ -286,9 +288,10 @@
     {
       "path": "/books/",
       "kind": "funnel",
-      "views": 5,
-      "clicks": 1,
+      "views": 6,
+      "clicks": 2,
       "labels": {
+        "book_checkout_open": 1,
         "book_sample_download": 1
       },
       "verdict": "working",
@@ -318,9 +321,9 @@
   ],
   "totals": {
     "guides": 21,
-    "guideViews": 6,
-    "guideClicks": 7,
-    "guidesWithViews": 2,
-    "guidesWithClicks": 2
+    "guideViews": 7,
+    "guideClicks": 8,
+    "guidesWithViews": 3,
+    "guidesWithClicks": 3
   }
 }
