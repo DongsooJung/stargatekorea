@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T03:56:51.026Z",
+  "updatedAt": "2026-12-23T03:21:29.228Z",
   "origin": "https://www.stargatekorea.net",
   "windowDays": 30,
   "source": "cloudflare",
@@ -39,11 +39,11 @@
     {
       "path": "/seoul-in-april/",
       "kind": "month",
-      "views": 0,
+      "views": 1,
       "clicks": 0,
       "labels": {},
-      "verdict": "no-data",
-      "action": "collect-data",
+      "verdict": "read-not-acting",
+      "action": "strengthen-offer",
       "mergeCandidate": null
     },
     {
@@ -230,7 +230,7 @@
     {
       "path": "/",
       "kind": "funnel",
-      "views": 44,
+      "views": 39,
       "clicks": 16,
       "labels": {
         "plan_pdf_download": 4,
@@ -321,9 +321,9 @@
   ],
   "totals": {
     "guides": 21,
-    "guideViews": 7,
+    "guideViews": 8,
     "guideClicks": 8,
-    "guidesWithViews": 3,
+    "guidesWithViews": 4,
     "guidesWithClicks": 3
   }
 }

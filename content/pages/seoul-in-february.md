@@ -4,7 +4,7 @@ slug: seoul-in-february
 excerpt: "February is cold, dry and often quieter than January, with Seollal sometimes landing here. What the weather, crowds and clothing are really like."
 category: travel-korea
 feed: true
-updated: 2026-11-15T09:00:00+09:00
+updated: "2026-12-23T09:00:00+09:00"
 ---
 
 *Editorial guide · Updated November 15, 2026*
@@ -12,7 +12,11 @@ updated: 2026-11-15T09:00:00+09:00
 February is the coldest-feeling month of the Seoul year, and the difference between a good day and a bad one comes down to your coat and your timing. The light stays low, the air stays dry, and the streets thin out once the holiday period passes. This page covers what the month is really like.
 
 <!-- factory:month-events -->
-Official listings for **February** are not published in our source yet. They appear here as soon as the [official Seoul event calendar](https://english.visitseoul.net/events) publishes them.
+### Official listings in February
+
+- **[SEOUL ON ICE 2026–2027 (Seoul Plaza Ice Skating Rink)](https://english.visitseoul.net/events/SEOUL-ON-ICE2026%E2%80%932027/ENPgq7ezz)** — December 18, 2026 – February 9, 2027
+
+Official listings only. Confirm hours, admission and any booking with the organizer.
 <!-- /factory:month-events -->
 
 ## What the weather actually means for your days
