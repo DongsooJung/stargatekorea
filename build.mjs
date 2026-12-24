@@ -26,7 +26,15 @@ const esc = (s = '') =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const fmtDate = (d) =>
   new Date(d).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'Asia/Seoul' });
-const readingTime = (text) => Math.max(1, Math.round(text.split(/\s+/).length / 220));
+const CJK = /[\u3400-\u9fff\uf900-\ufaff]/g;
+const readingTime = (text, lang = 'en') => {
+  if ((lang ?? 'en') !== 'en') {
+    const cjk = (text.match(CJK) || []).length;
+    const words = text.replace(CJK, ' ').split(/\s+/).filter(Boolean).length;
+    return Math.max(1, Math.round(cjk / 400 + words / 220));
+  }
+  return Math.max(1, Math.round(text.split(/\s+/).length / 220));
+};
 
 export function loadContent() {
   const read = (dir) =>
@@ -36,7 +44,8 @@ export function loadContent() {
       .map((f) => {
         const raw = fs.readFileSync(path.join(ROOT, 'content', dir, f), 'utf8');
         const { data, content } = matter(raw);
-        return { ...data, body: content, html: marked.parse(content), minutes: readingTime(content) };
+        const lang = data.lang ?? 'en';
+        return { ...data, lang, body: content, html: marked.parse(content), minutes: readingTime(content, lang) };
       });
   const posts = read('posts')
     .filter((p) => !p.draft)
@@ -63,8 +72,41 @@ const liveCategories = () => site.categories.filter((c) => live.cats.has(c.slug)
 
 const catOf = (slug) => site.categories.find((c) => c.slug === slug) || { slug, name: slug, icon: '•' };
 
-function layout({ title, description, pathname, body, type = 'website', jsonld, date, head = '' }) {
+// Locale settings per content language. English is the site default; zh-tw posts
+// under the /zh-tw/ path carry Traditional Chinese language signals.
+const LOCALES = {
+  en: { htmlLang: 'en', ogLocale: 'en_US' },
+  'zh-tw': { htmlLang: 'zh-Hant-TW', ogLocale: 'zh_TW' },
+};
+const HREFLANG = { en: 'en', 'zh-tw': 'zh-Hant-TW' };
+const localeOf = (lang = 'en') => LOCALES[lang] ?? { htmlLang: lang, ogLocale: String(lang).replace('-', '_') };
+const langOf = (p) => p.lang ?? 'en';
+const ZH_CATEGORY = { 'travel-korea': '韓國旅行', 'living-in-korea': '韓國生活', 'study-in-korea': '韓國留學', 'korean-culture': '韓國文化', books: '書籍與指南' };
+const zhCategoryName = (c) => ZH_CATEGORY[c.slug] ?? c.name;
+const fmtDateZh = (d) =>
+  new Intl.DateTimeFormat('zh-TW', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'Asia/Seoul' }).format(new Date(d));
+
+// A translation lives under its language prefix (zh-tw/...). Pair it with the
+// English post sharing the rest of the slug so both pages link each other via hreflang.
+function alternatesFor(post, allPosts) {
+  const isEn = langOf(post) === 'en';
+  const enSlug = isEn ? post.slug : post.slug.replace(/^zh-tw\//, '');
+  const en = isEn ? post : allPosts.find((x) => langOf(x) === 'en' && x.slug === enSlug);
+  const zh = isEn ? allPosts.find((x) => langOf(x) === 'zh-tw' && x.slug === `zh-tw/${post.slug}`) : post;
+  if (!en || !zh) return [];
+  return [
+    { hreflang: HREFLANG.en, href: `${site.url}/${en.slug}/` },
+    { hreflang: HREFLANG[langOf(zh)] ?? langOf(zh), href: `${site.url}/${zh.slug}/` },
+    { hreflang: 'x-default', href: `${site.url}/${en.slug}/` },
+  ];
+}
+
+const postCtaZhTw = `<aside class="post-cta"><p class="eyebrow">下一步</p><h2>把這份指南變成你的首爾行程。</h2><p>用你的日期、步調與興趣規劃免費行程，也可以查看英文 PDF 指南或詢問客製化數位簡報。</p><div class="cta"><a class="btn" href="/#plan" data-conversion="page_plan_open">建立免費行程 →</a><a class="text-link" href="/books/" data-conversion="page_book_open">查看 PDF 指南 →</a><a class="text-link" href="/custom-guide/" data-conversion="page_custom_open">詢問客製化簡報 →</a></div></aside>`;
+
+function layout({ title, description, pathname, body, type = 'website', jsonld, date, head = '', lang = 'en', locale, alternates = [] }) {
   const url = site.url + pathname;
+  const loc = localeOf(lang);
+  const ogLocale = locale ?? loc.ogLocale;
   const fullTitle = pathname === '/' ? `${site.title} — ${site.tagline}` : `${title} | ${site.title}`;
   const ads = site.adsenseClient
     ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.adsenseClient}" crossorigin="anonymous"></script>`
@@ -77,7 +119,7 @@ function layout({ title, description, pathname, body, type = 'website', jsonld, 
     .map((n) => `<a href="${n.href}"${pathname.startsWith(n.href) ? ' aria-current="page"' : ''}>${esc(n.label)}</a>`)
     .join('');
   return `<!doctype html>
-<html lang="en">
+<html lang="${esc(loc.htmlLang)}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -85,12 +127,13 @@ function layout({ title, description, pathname, body, type = 'website', jsonld, 
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${url}">
+${alternates.map((alt) => `<link rel="alternate" hreflang="${esc(alt.hreflang)}" href="${esc(alt.href)}">`).join('\n')}
 <meta property="og:type" content="${type}">
 <meta property="og:site_name" content="${esc(site.title)}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${url}">
-<meta property="og:locale" content="en_US">
+<meta property="og:locale" content="${esc(ogLocale)}">
 <meta name="twitter:card" content="summary">
 ${date ? `<meta property="article:published_time" content="${new Date(date).toISOString()}">` : ''}
 ${head}
@@ -296,6 +339,10 @@ export function build() {
   const today = koreaDay();
   const isExpired = (post) => isExpiredPost(post, today);
   const livePosts = posts.filter((post) => !isExpired(post));
+  // English listings (home Field notes, categories, related posts, RSS) only see
+  // English posts. Translations such as zh-tw stay out of them.
+  const enPosts = livePosts.filter((post) => langOf(post) === 'en');
+  const zhPosts = livePosts.filter((post) => langOf(post) !== 'en');
   live.cats = new Set(posts.map((p) => p.category));
   live.economy = reports.length > 0;
   fs.rmSync(DIST, { recursive: true, force: true });
@@ -308,11 +355,11 @@ export function build() {
   // Home
   const snapshot = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/data/seoul-events.json'), 'utf8'));
   const notices = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/data/travel-notices.json'), 'utf8'));
-  const currentWeek = livePosts.find((post) => post.weekStart && post.weekEnd && post.weekStart <= today && today <= post.weekEnd);
+  const currentWeek = enPosts.find((post) => post.weekStart && post.weekEnd && post.weekStart <= today && today <= post.weekEnd);
   const month = site.months[Number(today.slice(5, 7)) - 1];
   const monthPage = month ? pages.find((page) => page.slug === `seoul-in-${month.key}`) : null;
   const links = { weekSlug: currentWeek?.slug ?? null, monthSlug: monthPage?.slug ?? null, monthLabel: month?.label ?? null };
-  const home = homePage(livePosts, card, renderUpdates(snapshot, notices, new Date(), links), site.months);
+  const home = homePage(enPosts, card, renderUpdates(snapshot, notices, new Date(), links), site.months);
   write(
     'index.html',
     layout({
@@ -334,12 +381,16 @@ export function build() {
   // Posts
   for (const p of posts) {
     const c = catOf(p.category);
-    const related = livePosts.filter((x) => x.slug !== p.slug).slice(0, 3);
+    const isEn = langOf(p) === 'en';
+    const related = isEn
+      ? enPosts.filter((x) => x.slug !== p.slug).slice(0, 3)
+      : zhPosts.filter((x) => x.slug !== p.slug).slice(0, 3);
     const expired = isExpired(p);
     const expiredNotice = expired
       ? `<aside class="post-expired"><p><strong>This roundup has passed.</strong> It covered ${esc(p.weekStart)} – ${esc(p.weekEnd)}. Check <a href="/#seoul-this-week">this week's listings</a> or browse the <a href="/seoul-weekly/">weekly archive</a>.</p></aside>`
       : '';
-    const body = `
+    const body = isEn
+      ? `
 <article class="wrap narrow post">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/category/${c.slug}/">${esc(c.name)}</a></nav>
   ${expiredNotice}
@@ -355,7 +406,21 @@ export function build() {
     <p><strong>Campus Trips</strong> are small-group weekend trips for international students. Dates are not open for booking yet. Email <a href="mailto:${esc(site.email)}?subject=Campus%20Trips">${esc(site.email)}</a> with the subject "Campus Trips", or <a href="/campus-trips/">register your interest</a>.</p>
   </aside>
 </article>
-${related.length ? `<section class="wrap section"><div class="section-head"><h2>Keep reading</h2></div><div class="grid">${related.map(card).join('')}</div></section>` : ''}`;
+${related.length ? `<section class="wrap section"><div class="section-head"><h2>Keep reading</h2></div><div class="grid">${related.map(card).join('')}</div></section>` : ''}`
+      : `
+<article class="wrap narrow post">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">首頁</a> / ${esc(zhCategoryName(c))}</nav>
+  ${expiredNotice}
+  <h1>${esc(p.title)}</h1>
+  <p class="meta">${esc(site.author.name)} · <time datetime="${new Date(p.date).toISOString()}">${fmtDateZh(p.date)}</time> · ${p.minutes} 分鐘</p>
+  <p class="dek">${esc(p.excerpt)}</p>
+  <!-- ad-slot: post-top -->
+  <div class="prose">${p.html}</div>
+  <!-- ad-slot: post-bottom -->
+  ${postCtaZhTw}
+  ${p.tags?.length ? `<p class="tags">${p.tags.map((t) => `<span>#${esc(t)}</span>`).join('')}</p>` : ''}
+</article>
+${related.length ? `<section class="wrap section"><div class="section-head"><h2>繼續閱讀</h2></div><div class="grid">${related.map(card).join('')}</div></section>` : ''}`;
     write(
       `${p.slug}/index.html`,
       layout({
@@ -366,6 +431,8 @@ ${related.length ? `<section class="wrap section"><div class="section-head"><h2>
         type: 'article',
         date: p.date,
         head: expired ? '<meta name="robots" content="noindex,follow">' : '',
+        lang: langOf(p),
+        alternates: alternatesFor(p, livePosts),
         jsonld: {
           '@context': 'https://schema.org',
           '@type': 'BlogPosting',
@@ -376,7 +443,7 @@ ${related.length ? `<section class="wrap section"><div class="section-head"><h2>
           author: { '@type': 'Person', name: site.author.name },
           publisher: { '@type': 'Organization', name: site.publisher },
           mainEntityOfPage: `${site.url}/${p.slug}/`,
-          articleSection: c.name,
+          articleSection: isEn ? c.name : zhCategoryName(c),
         },
       })
     );
@@ -384,7 +451,7 @@ ${related.length ? `<section class="wrap section"><div class="section-head"><h2>
 
   // Categories
   for (const c of liveCategories()) {
-    const list = livePosts.filter((p) => p.category === c.slug);
+    const list = enPosts.filter((p) => p.category === c.slug);
     const body = `
 <section class="wrap section">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / Topics</nav>
@@ -421,7 +488,7 @@ ${related.length ? `<section class="wrap section"><div class="section-head"><h2>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>${esc(site.title)}</title><link>${site.url}/</link><description>${esc(site.description)}</description><language>en-us</language>
 <atom:link href="${site.url}/feed.xml" rel="self" type="application/rss+xml"/>
-${livePosts
+${enPosts
   .map(
     (p) => `<item><title>${esc(p.title)}</title><link>${site.url}/${p.slug}/</link><guid>${site.url}/${p.slug}/</guid><pubDate>${new Date(p.date).toUTCString()}</pubDate><category>${esc(catOf(p.category).name)}</category><description>${esc(p.excerpt)}</description></item>`
   )
@@ -441,7 +508,7 @@ ${reports
   write('feed.xml', feed);
 
   const urls = [
-    { loc: '/', lastmod: livePosts[0]?.date },
+    { loc: '/', lastmod: enPosts[0]?.date },
     ...livePosts.map((p) => ({ loc: `/${p.slug}/`, lastmod: p.updated || p.date })),
     ...liveCategories().map((c) => ({ loc: `/category/${c.slug}/` })),
     ...pages.map((pg) => ({ loc: `/${pg.slug}/`, lastmod: pg.updated || pg.date })),
