@@ -105,6 +105,8 @@ const postCtaZhTw = `<aside class="post-cta"><p class="eyebrow">下一步</p><h2
 
 function layout({ title, description, pathname, body, type = 'website', jsonld, date, head = '', lang = 'en', locale, alternates = [] }) {
   const url = site.url + pathname;
+  const ogImage = site.url + (site.ogImage || '/images/stargate-korea-og.png');
+  const ogImageAlt = `${site.title} — ${site.tagline}`;
   const loc = localeOf(lang);
   const ogLocale = locale ?? loc.ogLocale;
   const fullTitle = pathname === '/' ? `${site.title} — ${site.tagline}` : `${title} | ${site.title}`;
@@ -134,7 +136,12 @@ ${alternates.map((alt) => `<link rel="alternate" hreflang="${esc(alt.hreflang)}"
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${url}">
 <meta property="og:locale" content="${esc(ogLocale)}">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="${esc(ogImage)}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${esc(ogImageAlt)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="${esc(ogImage)}">
 ${date ? `<meta property="article:published_time" content="${new Date(date).toISOString()}">` : ''}
 ${head}
 <link rel="alternate" type="application/rss+xml" title="${esc(site.title)}" href="${site.url}/feed.xml">
@@ -449,6 +456,46 @@ ${related.length ? `<section class="wrap section"><div class="section-head"><h2>
     );
   }
 
+  // Traditional Chinese landing (/zh-tw/). The translated posts are written above.
+  if (zhPosts.length) {
+    const zhCards = zhPosts
+      .map((p) => {
+        const c = catOf(p.category);
+        return `<article class="card">
+  <a class="cat-chip" href="/category/${c.slug}/">${esc(zhCategoryName(c))}</a>
+  <h3><a href="/${p.slug}/">${esc(p.title)}</a></h3>
+  <p>${esc(p.excerpt)}</p>
+  <p class="meta"><time datetime="${new Date(p.date).toISOString()}">${fmtDateZh(p.date)}</time> · ${p.minutes} 分鐘</p>
+</article>`;
+      })
+      .join('');
+    const zhEnglishLinks = zhPosts
+      .map((p) => {
+        const en = livePosts.find((x) => langOf(x) === 'en' && x.slug === p.slug.replace(/^zh-tw\//, ''));
+        return en ? `<a href="/${en.slug}/">${esc(en.title)}</a>` : '';
+      })
+      .filter(Boolean)
+      .join(' · ');
+    const body = `
+<section class="wrap section">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">首頁</a> / 繁體中文</nav>
+  <div class="section-head"><p class="eyebrow">繁體中文</p><h1>首爾旅遊指南</h1><p class="lead">以官方資料查證的首爾旅遊指南。更多英文指南請看 <a href="/">Stargate Korea 英文首頁</a>。</p></div>
+  <div class="grid">${zhCards}</div>
+  ${zhEnglishLinks ? `<p class="muted">English version: ${zhEnglishLinks} · <a href="/">English home</a></p>` : ''}
+  ${postCtaZhTw}
+</section>`;
+    write(
+      'zh-tw/index.html',
+      layout({
+        title: '首爾旅遊指南',
+        description: '以官方資料查證的首爾旅遊指南（繁體中文）：首爾地鐵票價、T-money 交通卡、氣候同行卡，以及付款與換匯資訊。',
+        pathname: '/zh-tw/',
+        body,
+        lang: 'zh-tw',
+      })
+    );
+  }
+
   // Categories
   for (const c of liveCategories()) {
     const list = enPosts.filter((p) => p.category === c.slug);
@@ -510,6 +557,7 @@ ${reports
   const urls = [
     { loc: '/', lastmod: enPosts[0]?.date },
     ...livePosts.map((p) => ({ loc: `/${p.slug}/`, lastmod: p.updated || p.date })),
+    ...(zhPosts.length ? [{ loc: '/zh-tw/', lastmod: zhPosts[0].updated || zhPosts[0].date }] : []),
     ...liveCategories().map((c) => ({ loc: `/category/${c.slug}/` })),
     ...pages.map((pg) => ({ loc: `/${pg.slug}/`, lastmod: pg.updated || pg.date })),
     ...travelPages.map((pg) => ({ loc: `/${pg.slug}/`, lastmod: '2026-11-13T16:30:00+09:00' })),

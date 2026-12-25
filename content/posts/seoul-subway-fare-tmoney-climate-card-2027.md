@@ -7,6 +7,8 @@ tags: [Seoul subway, T-money, Climate Card, Seoul transport, travel card]
 excerpt: "Seoul subway fares, T-money card and refund costs, and when the Climate Card short-term pass pays off for a 2027 trip."
 ---
 
+繁體中文版：[首爾地鐵票價、T-money 交通卡與氣候同行卡 2027 旅客指南](/zh-tw/seoul-subway-fare-tmoney-climate-card-2027/)
+
 Seoul's subway fare depends on how you pay. A stored-value T-money card pays 1,550 won for the first 10 km of a ride. A single-journey ticket costs 1,650 won and holds a 500 won deposit until you leave the station. A Climate Card short-term pass turns the whole trip into an unlimited pass for one to seven days.
 
 This guide compares the three options on the prices in force at the end of 2026, checked against Seoul Metropolitan Government, T-money and Airport Railroad pages on December 24, 2026. It also separates what is already fixed for 2027 from what Seoul has only said it is considering.

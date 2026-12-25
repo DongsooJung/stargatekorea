@@ -5,6 +5,8 @@ export default {
   description:
     'Plan your first Seoul trip with free itineraries, practical travel essentials and a custom digital guide enquiry. Independent Korea travel advice from Seoul.',
   url: 'https://www.stargatekorea.net',
+  // Default social preview image (1200x630) used by every page.
+  ogImage: '/images/stargate-korea-og.png',
   language: 'en-US',
   author: { name: 'Dongsoo Jung', login: 'dongsoo', email: 'ceo@stargateedu.co.kr' },
   publisher: 'Stargate Corporation (주식회사 별의문)',
@@ -81,5 +83,7 @@ export default {
     { label: 'Contact', href: '/contact/' },
     { label: 'How we earn', href: '/disclosure/' },
     { label: 'Privacy Policy', href: '/privacy-policy/' },
+    { label: 'Stargate Education', href: 'https://www.stargateedu.co.kr/' },
+    { label: 'Stargate Learn', href: 'https://stargatelearn.com/' },
   ],
 };
