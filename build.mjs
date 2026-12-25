@@ -532,24 +532,34 @@ ${related.length ? `<section class="wrap section"><div class="section-head"><h2>
   write('404.html', layout({ title: 'Page not found', description: 'This page could not be found.', pathname: '/404.html', head: '<meta name="robots" content="noindex">', body: `<section class="wrap narrow section"><h1>Page not found</h1><p>The page you are looking for does not exist. <a href="/">Go to the homepage</a>.</p></section>` }));
 
   // Feed, sitemap, robots, ads.txt
+  // Pinterest reads the Pin image from each item's <enclosure>. A post keeps its own
+  // 1000x1500 card at static/images/pins/<slug>.jpg; anything else uses the site OG image.
+  const pinEnclosure = (slug) => {
+    const own = path.join(ROOT, 'static', 'images', 'pins', `${slug}.jpg`);
+    if (fs.existsSync(own)) {
+      return `<enclosure url="${site.url}/images/pins/${slug}.jpg" length="${fs.statSync(own).size}" type="image/jpeg"/>`;
+    }
+    const fallback = path.join(ROOT, 'static', 'images', 'stargate-korea-og.png');
+    return `<enclosure url="${site.url}/images/stargate-korea-og.png" length="${fs.statSync(fallback).size}" type="image/png"/>`;
+  };
   const feed = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
 <title>${esc(site.title)}</title><link>${site.url}/</link><description>${esc(site.description)}</description><language>en-us</language>
 <atom:link href="${site.url}/feed.xml" rel="self" type="application/rss+xml"/>
 ${enPosts
   .map(
-    (p) => `<item><title>${esc(p.title)}</title><link>${site.url}/${p.slug}/</link><guid>${site.url}/${p.slug}/</guid><pubDate>${new Date(p.date).toUTCString()}</pubDate><category>${esc(catOf(p.category).name)}</category><description>${esc(p.excerpt)}</description></item>`
+    (p) => `<item><title>${esc(p.title)}</title><link>${site.url}/${p.slug}/</link><guid>${site.url}/${p.slug}/</guid><pubDate>${new Date(p.date).toUTCString()}</pubDate><category>${esc(catOf(p.category).name)}</category><description>${esc(p.excerpt)}</description>${pinEnclosure(p.slug)}</item>`
   )
   .join('\n')}
 ${pages
   .filter((pg) => pg.feed === true)
   .map(
-    (pg) => `<item><title>${esc(pg.title)}</title><link>${site.url}/${pg.slug}/</link><guid>${site.url}/${pg.slug}/</guid><pubDate>${new Date(pg.updated || '2026-01-01').toUTCString()}</pubDate><category>${esc(catOf(pg.category || 'travel-korea').name)}</category><description>${esc(pg.excerpt)}</description></item>`
+    (pg) => `<item><title>${esc(pg.title)}</title><link>${site.url}/${pg.slug}/</link><guid>${site.url}/${pg.slug}/</guid><pubDate>${new Date(pg.updated || '2026-01-01').toUTCString()}</pubDate><category>${esc(catOf(pg.category || 'travel-korea').name)}</category><description>${esc(pg.excerpt)}</description>${pinEnclosure(pg.slug)}</item>`
   )
   .join('\n')}
 ${reports
   .map(
-    (r) => `<item><title>${esc(r.title)}</title><link>${site.url}/economy/${r.slug}/</link><guid>${site.url}/economy/${r.slug}/</guid><pubDate>${new Date(r.date).toUTCString()}</pubDate><category>${esc(secOf(r.section).name)}</category><description>${esc(r.excerpt)}</description></item>`
+    (r) => `<item><title>${esc(r.title)}</title><link>${site.url}/economy/${r.slug}/</link><guid>${site.url}/economy/${r.slug}/</guid><pubDate>${new Date(r.date).toUTCString()}</pubDate><category>${esc(secOf(r.section).name)}</category><description>${esc(r.excerpt)}</description>${pinEnclosure(r.slug)}</item>`
   )
   .join('\n')}
 </channel></rss>`;
