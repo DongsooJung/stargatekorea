@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T03:10:51.689Z",
+  "updatedAt": "2026-12-25T07:24:30.847Z",
   "origin": "https://www.stargatekorea.net",
   "windowDays": 30,
   "source": "cloudflare",
@@ -230,7 +230,7 @@
     {
       "path": "/",
       "kind": "funnel",
-      "views": 53,
+      "views": 54,
       "clicks": 16,
       "labels": {
         "plan_pdf_download": 4,
@@ -278,7 +278,7 @@
     {
       "path": "/travel-essentials/",
       "kind": "funnel",
-      "views": 2,
+      "views": 3,
       "clicks": 0,
       "labels": {},
       "verdict": "read-not-acting",
@@ -301,7 +301,7 @@
     {
       "path": "/custom-guide/",
       "kind": "funnel",
-      "views": 2,
+      "views": 3,
       "clicks": 0,
       "labels": {},
       "verdict": "read-not-acting",

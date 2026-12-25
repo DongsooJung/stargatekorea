@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-25T03:10:51.855Z",
+  "updatedAt": "2026-12-25T07:24:30.990Z",
   "origin": "https://www.stargatekorea.net",
   "windowDays": 30,
   "source": "guide-metrics",
-  "measuredAt": "2026-12-25T03:10:51.689Z",
+  "measuredAt": "2026-12-25T07:24:30.847Z",
   "rule": "A page is judged by money, not by traffic. Every click is placed on the money path — read, free plan, paid offer considered, purchase intent, order — and a page is a finding when it was read often enough to trust the reading and produced no step toward money. The completed order happens in the Korean store and by email, so the last step is external and is never counted here.",
   "dataQuality": "Every analytics read sends the Origin of this site. The service keeps one store per site, so a request without Origin answers with another Stargate site's data. This report reuses the views and click labels already collected for the guides, so no click is counted twice. Page views are recorded per path and clicks per path, action and destination.",
   "stages": [
@@ -454,7 +454,7 @@
     {
       "path": "/",
       "kind": "funnel",
-      "views": 53,
+      "views": 54,
       "clicks": 16,
       "stageClicks": {
         "attention": 0,
@@ -530,7 +530,7 @@
     {
       "path": "/travel-essentials/",
       "kind": "funnel",
-      "views": 2,
+      "views": 3,
       "clicks": 0,
       "stageClicks": {
         "attention": 0,
@@ -568,7 +568,7 @@
     {
       "path": "/custom-guide/",
       "kind": "funnel",
-      "views": 2,
+      "views": 3,
       "clicks": 0,
       "stageClicks": {
         "attention": 0,
@@ -605,7 +605,7 @@
     }
   ],
   "funnel": {
-    "views": 71,
+    "views": 74,
     "clicks": 26,
     "revenueScore": 47,
     "stageClicks": {
@@ -675,7 +675,24 @@
       }
     ]
   },
-  "findings": [],
+  "findings": [
+    {
+      "code": "revenue_no_intent",
+      "target": "/travel-essentials/",
+      "kind": "funnel",
+      "views": 3,
+      "stage": "consideration",
+      "revenueImpact": 4.806
+    },
+    {
+      "code": "revenue_no_intent",
+      "target": "/custom-guide/",
+      "kind": "funnel",
+      "views": 3,
+      "stage": "consideration",
+      "revenueImpact": 4.806
+    }
+  ],
   "watch": [
     {
       "target": "/seoul-in-april/",
@@ -683,26 +700,12 @@
       "views": 1,
       "stage": "consideration",
       "reason": "fewer than 3 reads"
-    },
-    {
-      "target": "/travel-essentials/",
-      "kind": "funnel",
-      "views": 2,
-      "stage": "consideration",
-      "reason": "fewer than 3 reads"
-    },
-    {
-      "target": "/custom-guide/",
-      "kind": "funnel",
-      "views": 2,
-      "stage": "consideration",
-      "reason": "fewer than 3 reads"
     }
   ],
   "totals": {
     "paths": 29,
     "pathsWithViews": 8,
-    "pathsWithReads": 3,
+    "pathsWithReads": 5,
     "clicks": 26,
     "revenueScore": 47,
     "activationClicks": 16,

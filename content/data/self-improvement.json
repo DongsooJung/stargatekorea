@@ -3,7 +3,7 @@
   "rule": "Every page a visitor can land on must offer a next step inside the content, and that step must be measurable. The work is then ranked by money: every click is placed on the money path — read, free plan, paid offer considered, purchase intent — and a finding is worth what it costs to leave that money on the table. The completed order happens in the Korean store and by email, so the last step is external and is never counted here.",
   "dataQuality": "Every analytics read sends the Origin of this site. The service keeps one store per site, so a request without Origin answers with another Stargate site's data. Page views are recorded per path and clicks per path, action and destination. The revenue report reuses those same clicks, so no click is counted twice, and it states whether the data collected so far can settle the ranking at all.",
   "revenue": {
-    "updatedAt": "2026-12-25T03:10:51.855Z",
+    "updatedAt": "2026-12-25T07:24:30.990Z",
     "sufficiency": {
       "canRank": true,
       "moneyStepsMeasured": true,
@@ -52,7 +52,7 @@
     "totals": {
       "paths": 29,
       "pathsWithViews": 8,
-      "pathsWithReads": 3,
+      "pathsWithReads": 5,
       "clicks": 26,
       "revenueScore": 47,
       "activationClicks": 16,
@@ -61,48 +61,27 @@
       "orderClicks": 0
     }
   },
-  "openFindings": [],
+  "openFindings": [
+    {
+      "code": "revenue_no_intent",
+      "target": "/custom-guide/",
+      "kind": "funnel",
+      "views": 3,
+      "stage": "consideration",
+      "revenueImpact": 4.806,
+      "count": 2
+    },
+    {
+      "code": "revenue_no_intent",
+      "target": "/travel-essentials/",
+      "kind": "funnel",
+      "views": 3,
+      "stage": "consideration",
+      "revenueImpact": 4.806,
+      "count": 2
+    }
+  ],
   "iterations": [
-    {
-      "date": "2026-12-15",
-      "pagesInScope": 49,
-      "pagesWithOffer": 49,
-      "pagesMissingOffer": 0,
-      "pagesUnmeasured": 0,
-      "pagesRevenueReady": 49,
-      "openFindings": 0,
-      "repaired": 0,
-      "guideViews": 2,
-      "guideClicks": 4,
-      "guidesWithViews": 1,
-      "guidesWithClicks": 1,
-      "revenueScore": 25.5,
-      "activationClicks": 14,
-      "considerationClicks": 3,
-      "revenueIntentClicks": 0,
-      "pathsWithReads": 2,
-      "streak": 84
-    },
-    {
-      "date": "2026-12-15",
-      "pagesInScope": 49,
-      "pagesWithOffer": 49,
-      "pagesMissingOffer": 0,
-      "pagesUnmeasured": 0,
-      "pagesRevenueReady": 49,
-      "openFindings": 0,
-      "repaired": 0,
-      "guideViews": 2,
-      "guideClicks": 4,
-      "guidesWithViews": 1,
-      "guidesWithClicks": 1,
-      "revenueScore": 25.5,
-      "activationClicks": 14,
-      "considerationClicks": 3,
-      "revenueIntentClicks": 0,
-      "pathsWithReads": 2,
-      "streak": 85
-    },
     {
       "date": "2026-12-16",
       "pagesInScope": 49,
@@ -662,9 +641,49 @@
       "revenueIntentClicks": 1,
       "pathsWithReads": 3,
       "streak": 113
+    },
+    {
+      "date": "2026-12-25",
+      "pagesInScope": 55,
+      "pagesWithOffer": 55,
+      "pagesMissingOffer": 0,
+      "pagesUnmeasured": 0,
+      "pagesRevenueReady": 55,
+      "openFindings": 2,
+      "repaired": 0,
+      "guideViews": 8,
+      "guideClicks": 8,
+      "guidesWithViews": 4,
+      "guidesWithClicks": 3,
+      "revenueScore": 47,
+      "activationClicks": 16,
+      "considerationClicks": 7,
+      "revenueIntentClicks": 1,
+      "pathsWithReads": 5,
+      "streak": 114
+    },
+    {
+      "date": "2026-12-25",
+      "pagesInScope": 55,
+      "pagesWithOffer": 55,
+      "pagesMissingOffer": 0,
+      "pagesUnmeasured": 0,
+      "pagesRevenueReady": 55,
+      "openFindings": 2,
+      "repaired": 0,
+      "guideViews": 8,
+      "guideClicks": 8,
+      "guidesWithViews": 4,
+      "guidesWithClicks": 3,
+      "revenueScore": 47,
+      "activationClicks": 16,
+      "considerationClicks": 7,
+      "revenueIntentClicks": 1,
+      "pathsWithReads": 5,
+      "streak": 115
     }
   ],
   "today": "2026-12-25",
   "repaired": [],
-  "guideMetrics": "2026-12-25T03:10:51.689Z"
+  "guideMetrics": "2026-12-25T07:24:30.847Z"
 }
