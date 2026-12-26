@@ -4,7 +4,7 @@ slug: seoul-weekly
 excerpt: "An index of our dated Seoul event roundups, each checked against the official Visit Seoul listing."
 category: travel-korea
 feed: true
-updated: "2026-12-21T09:00:00+09:00"
+updated: "2026-12-26T09:00:00+09:00"
 ---
 
 *Editorial guide · Updated November 15, 2026*
@@ -16,7 +16,7 @@ Seoul changes its programme week by week, and a festival, exhibition or market t
 
 - [January 4–10, 2027](/seoul-week-of-2027-01-04/) — 3 official listings
 - [December 28, 2026 – January 3, 2027](/seoul-week-of-2026-12-28/) — 5 official listings
-- [December 21–27, 2026](/seoul-week-of-2026-12-21/) — 7 official listings
+- [December 21–27, 2026](/seoul-week-of-2026-12-21/) — 6 official listings
 - [December 14–20, 2026](/seoul-week-of-2026-12-14/) — 7 official listings · past week
 - [December 7–13, 2026](/seoul-week-of-2026-12-07/) — 5 official listings · past week
 - [November 30 – December 6, 2026](/seoul-week-of-2026-11-30/) — 2 official listings · past week
