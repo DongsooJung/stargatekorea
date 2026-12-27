@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T03:05:08.206Z",
+  "updatedAt": "2026-12-27T02:37:22.241Z",
   "origin": "https://www.stargatekorea.net",
   "windowDays": 30,
   "source": "cloudflare",
@@ -81,11 +81,13 @@
     {
       "path": "/seoul-in-august/",
       "kind": "month",
-      "views": 0,
-      "clicks": 0,
-      "labels": {},
-      "verdict": "no-data",
-      "action": "collect-data",
+      "views": 1,
+      "clicks": 1,
+      "labels": {
+        "page_book_open": 1
+      },
+      "verdict": "working",
+      "action": "keep-separate",
       "mergeCandidate": null
     },
     {
@@ -198,11 +200,11 @@
     {
       "path": "/seoul-week-of-2026-12-21/",
       "kind": "week",
-      "views": 0,
+      "views": 1,
       "clicks": 0,
       "labels": {},
-      "verdict": "no-data",
-      "action": "collect-data",
+      "verdict": "read-not-acting",
+      "action": "strengthen-offer",
       "mergeCandidate": null
     },
     {
@@ -230,7 +232,7 @@
     {
       "path": "/",
       "kind": "funnel",
-      "views": 54,
+      "views": 55,
       "clicks": 16,
       "labels": {
         "plan_pdf_download": 4,
@@ -288,7 +290,7 @@
     {
       "path": "/books/",
       "kind": "funnel",
-      "views": 6,
+      "views": 5,
       "clicks": 2,
       "labels": {
         "book_checkout_open": 1,
@@ -321,9 +323,9 @@
   ],
   "totals": {
     "guides": 21,
-    "guideViews": 8,
-    "guideClicks": 8,
-    "guidesWithViews": 4,
-    "guidesWithClicks": 3
+    "guideViews": 10,
+    "guideClicks": 9,
+    "guidesWithViews": 6,
+    "guidesWithClicks": 4
   }
 }
