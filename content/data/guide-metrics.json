@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T02:37:22.241Z",
+  "updatedAt": "2026-12-28T01:01:59.147Z",
   "origin": "https://www.stargatekorea.net",
   "windowDays": 30,
   "source": "cloudflare",
@@ -29,11 +29,13 @@
     {
       "path": "/seoul-in-march/",
       "kind": "month",
-      "views": 0,
-      "clicks": 0,
-      "labels": {},
-      "verdict": "no-data",
-      "action": "collect-data",
+      "views": 1,
+      "clicks": 1,
+      "labels": {
+        "page_book_open": 1
+      },
+      "verdict": "working",
+      "action": "keep-separate",
       "mergeCandidate": null
     },
     {
@@ -190,11 +192,11 @@
     {
       "path": "/seoul-week-of-2026-12-14/",
       "kind": "week",
-      "views": 0,
+      "views": 1,
       "clicks": 0,
       "labels": {},
-      "verdict": "no-data",
-      "action": "collect-data",
+      "verdict": "read-not-acting",
+      "action": "strengthen-offer",
       "mergeCandidate": null
     },
     {
@@ -219,6 +221,16 @@
     },
     {
       "path": "/seoul-week-of-2027-01-04/",
+      "kind": "week",
+      "views": 0,
+      "clicks": 0,
+      "labels": {},
+      "verdict": "no-data",
+      "action": "collect-data",
+      "mergeCandidate": null
+    },
+    {
+      "path": "/seoul-week-of-2027-01-11/",
       "kind": "week",
       "views": 0,
       "clicks": 0,
@@ -260,11 +272,13 @@
     {
       "path": "/seoul-starter/",
       "kind": "funnel",
-      "views": 0,
-      "clicks": 0,
-      "labels": {},
-      "verdict": "no-data",
-      "action": "collect-data",
+      "views": 1,
+      "clicks": 1,
+      "labels": {
+        "page_book_open": 1
+      },
+      "verdict": "working",
+      "action": "keep-separate",
       "mergeCandidate": null
     },
     {
@@ -290,7 +304,7 @@
     {
       "path": "/books/",
       "kind": "funnel",
-      "views": 5,
+      "views": 4,
       "clicks": 2,
       "labels": {
         "book_checkout_open": 1,
@@ -322,10 +336,10 @@
     }
   ],
   "totals": {
-    "guides": 21,
-    "guideViews": 10,
-    "guideClicks": 9,
-    "guidesWithViews": 6,
-    "guidesWithClicks": 4
+    "guides": 22,
+    "guideViews": 12,
+    "guideClicks": 10,
+    "guidesWithViews": 8,
+    "guidesWithClicks": 5
   }
 }

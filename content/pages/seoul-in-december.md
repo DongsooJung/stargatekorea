@@ -4,7 +4,7 @@ slug: seoul-in-december
 excerpt: "December is cold, dry and festive, with illuminations, year-end closures and the quietest weekdays of the year. How to plan a December visit."
 category: travel-korea
 feed: true
-updated: "2026-12-26T09:00:00+09:00"
+updated: "2026-12-28T09:00:00+09:00"
 ---
 
 *Editorial guide · Updated November 15, 2026*
@@ -15,7 +15,6 @@ December is cold, dry and unusually quiet in a way that surprises first-time vis
 ### Official listings in December
 
 - **[Korea Christmas Festival](https://english.visitseoul.net/events/2026KoreaChristmasFestival/ENPqjti55)** — November 16, 2026 – December 31, 2026
-- **[2026 Gangnam Eyes Media Winter Festa](https://english.visitseoul.net/events/2026Gangnam-Eyes-Media-Winter-Festa/ENPm1s2m9)** — Dec 3 – Dec 27, 2026
 - **[2026 Gwanghwamun Market](https://english.visitseoul.net/events/2026GwanghwamunMarket/ENP0rc1ic)** — December 11, 2026 – January 10, 2027
 - **[2026 Seoul Lantern Festival](https://english.visitseoul.net/events/2026SeoulLanternFestival/ENPi0rhml)** — December 11, 2026 – January 31, 2027
 - **[Seoul Light DDP 2026 Winter](https://english.visitseoul.net/events/SeoulLightDDP2026Winter/ENP4vpsb4)** — Dec 17 – Dec 31, 2026

@@ -1,6 +1,6 @@
 ---
-updated: "2026-12-18T09:00:00+09:00"
-title: "Seoul Week of December 28, 2026 – January 3, 2027"
+updated: "2026-12-28T09:00:00+09:00"
+title: "This Week in Seoul: December 28, 2026 – January 3, 2027"
 slug: "seoul-week-of-2026-12-28"
 date: 2026-12-14T09:00:00+09:00
 category: travel-korea
@@ -12,11 +12,11 @@ weekEnd: "2027-01-03"
 expires: "2027-01-03"
 eventCount: 5
 ---
-The official listing already includes the weeks ahead, so we publish this early. This roundup covers **December 28, 2026 – January 3, 2027**, and we update it when the organizer changes details.
+Every week we check the official Visit Seoul listing and turn it into a dated plan you can use. This one covers **December 28, 2026 – January 3, 2027**.
 
 Dates, hours and admission can change, so every entry below links to the organizer's own page. Confirm before you travel.
 
-## Official listings for the week
+## Official listings for this week
 
 - **[Korea Christmas Festival](https://english.visitseoul.net/events/2026KoreaChristmasFestival/ENPqjti55)** — November 16, 2026 – December 31, 2026
 - **[2026 Gwanghwamun Market](https://english.visitseoul.net/events/2026GwanghwamunMarket/ENP0rc1ic)** — December 11, 2026 – January 10, 2027
