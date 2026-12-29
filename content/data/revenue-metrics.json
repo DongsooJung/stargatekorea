@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-28T02:52:41.025Z",
+  "updatedAt": "2026-12-29T04:40:01.899Z",
   "origin": "https://www.stargatekorea.net",
   "windowDays": 30,
   "source": "guide-metrics",
-  "measuredAt": "2026-12-28T02:52:40.865Z",
+  "measuredAt": "2026-12-29T04:40:01.736Z",
   "rule": "A page is judged by money, not by traffic. Every click is placed on the money path — read, free plan, paid offer considered, purchase intent, order — and a page is a finding when it was read often enough to trust the reading and produced no step toward money. The completed order happens in the Korean store and by email, so the last step is external and is never counted here.",
   "dataQuality": "Every analytics read sends the Origin of this site. The service keeps one store per site, so a request without Origin answers with another Stargate site's data. This report reuses the views and click labels already collected for the guides, so no click is counted twice. Page views are recorded per path and clicks per path, action and destination.",
   "stages": [
@@ -90,7 +90,7 @@
     {
       "path": "/seoul-in-march/",
       "kind": "month",
-      "views": 1,
+      "views": 4,
       "clicks": 1,
       "stageClicks": {
         "attention": 0,
@@ -473,7 +473,7 @@
     {
       "path": "/",
       "kind": "funnel",
-      "views": 55,
+      "views": 58,
       "clicks": 16,
       "stageClicks": {
         "attention": 0,
@@ -530,7 +530,7 @@
     {
       "path": "/category/travel-korea/",
       "kind": "funnel",
-      "views": 0,
+      "views": 1,
       "clicks": 0,
       "stageClicks": {
         "attention": 0,
@@ -543,7 +543,7 @@
       },
       "revenueScore": 0,
       "topStage": null,
-      "verdict": "no-data",
+      "verdict": "read-not-acting",
       "moneyStep": "attention"
     },
     {
@@ -624,7 +624,7 @@
     }
   ],
   "funnel": {
-    "views": 78,
+    "views": 85,
     "clicks": 29,
     "revenueScore": 56,
     "stageClicks": {
@@ -733,12 +733,19 @@
       "views": 1,
       "stage": "consideration",
       "reason": "fewer than 3 reads"
+    },
+    {
+      "target": "/category/travel-korea/",
+      "kind": "funnel",
+      "views": 1,
+      "stage": "consideration",
+      "reason": "fewer than 3 reads"
     }
   ],
   "totals": {
     "paths": 30,
-    "pathsWithViews": 13,
-    "pathsWithReads": 5,
+    "pathsWithViews": 14,
+    "pathsWithReads": 6,
     "clicks": 29,
     "revenueScore": 56,
     "activationClicks": 16,
