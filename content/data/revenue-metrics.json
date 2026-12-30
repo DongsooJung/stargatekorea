@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-30T00:56:17.145Z",
+  "updatedAt": "2026-12-30T03:32:42.964Z",
   "origin": "https://www.stargatekorea.net",
   "windowDays": 30,
   "source": "guide-metrics",
-  "measuredAt": "2026-12-30T00:56:17.030Z",
+  "measuredAt": "2026-12-30T03:32:42.810Z",
   "rule": "A page is judged by money, not by traffic. Every click is placed on the money path — read, free plan, paid offer considered, purchase intent, order — and a page is a finding when it was read often enough to trust the reading and produced no step toward money. The completed order happens in the Korean store and by email, so the last step is external and is never counted here.",
   "dataQuality": "Every analytics read sends the Origin of this site. The service keeps one store per site, so a request without Origin answers with another Stargate site's data. This report reuses the views and click labels already collected for the guides, so no click is counted twice. Page views are recorded per path and clicks per path, action and destination.",
   "stages": [
@@ -283,7 +283,7 @@
     {
       "path": "/seoul-week-of-2026-11-09/",
       "kind": "week",
-      "views": 0,
+      "views": 1,
       "clicks": 0,
       "stageClicks": {
         "attention": 0,
@@ -296,7 +296,7 @@
       },
       "revenueScore": 0,
       "topStage": null,
-      "verdict": "no-data",
+      "verdict": "read-not-acting",
       "moneyStep": "attention"
     },
     {
@@ -340,7 +340,7 @@
     {
       "path": "/seoul-week-of-2026-11-30/",
       "kind": "week",
-      "views": 0,
+      "views": 1,
       "clicks": 0,
       "stageClicks": {
         "attention": 0,
@@ -353,13 +353,13 @@
       },
       "revenueScore": 0,
       "topStage": null,
-      "verdict": "no-data",
+      "verdict": "read-not-acting",
       "moneyStep": "attention"
     },
     {
       "path": "/seoul-week-of-2026-12-07/",
       "kind": "week",
-      "views": 0,
+      "views": 1,
       "clicks": 0,
       "stageClicks": {
         "attention": 0,
@@ -372,7 +372,7 @@
       },
       "revenueScore": 0,
       "topStage": null,
-      "verdict": "no-data",
+      "verdict": "read-not-acting",
       "moneyStep": "attention"
     },
     {
@@ -473,18 +473,18 @@
     {
       "path": "/",
       "kind": "funnel",
-      "views": 56,
-      "clicks": 16,
+      "views": 59,
+      "clicks": 20,
       "stageClicks": {
         "attention": 0,
-        "activation": 15,
+        "activation": 19,
         "consideration": 1,
         "intent": 0,
         "revenue": 0,
         "unclassified": 0,
         "unclassifiedLabels": {}
       },
-      "revenueScore": 19,
+      "revenueScore": 23,
       "topStage": "consideration",
       "verdict": "consideration",
       "moneyStep": "consideration"
@@ -568,18 +568,18 @@
     {
       "path": "/books/",
       "kind": "funnel",
-      "views": 4,
-      "clicks": 2,
+      "views": 5,
+      "clicks": 3,
       "stageClicks": {
         "attention": 0,
         "activation": 0,
         "consideration": 1,
-        "intent": 1,
+        "intent": 2,
         "revenue": 0,
         "unclassified": 0,
         "unclassifiedLabels": {}
       },
-      "revenueScore": 12,
+      "revenueScore": 19.5,
       "topStage": "intent",
       "verdict": "intent",
       "moneyStep": "intent"
@@ -587,7 +587,7 @@
     {
       "path": "/custom-guide/",
       "kind": "funnel",
-      "views": 3,
+      "views": 5,
       "clicks": 0,
       "stageClicks": {
         "attention": 0,
@@ -624,14 +624,14 @@
     }
   ],
   "funnel": {
-    "views": 84,
-    "clicks": 29,
-    "revenueScore": 56,
+    "views": 93,
+    "clicks": 34,
+    "revenueScore": 67.5,
     "stageClicks": {
       "attention": 0,
-      "activation": 16,
+      "activation": 20,
       "consideration": 10,
-      "intent": 1,
+      "intent": 2,
       "revenue": 0
     },
     "steps": [
@@ -645,7 +645,7 @@
       {
         "id": "activation",
         "label": "Free plan used",
-        "clicks": 16,
+        "clicks": 20,
         "weight": 1,
         "external": false
       },
@@ -659,7 +659,7 @@
       {
         "id": "intent",
         "label": "Purchase intent",
-        "clicks": 1,
+        "clicks": 2,
         "weight": 5,
         "external": false
       },
@@ -680,12 +680,12 @@
       {
         "from": "activation",
         "to": "consideration",
-        "ratio": 0.625
+        "ratio": 0.5
       },
       {
         "from": "consideration",
         "to": "intent",
-        "ratio": 0.1
+        "ratio": 0.2
       },
       {
         "from": "intent",
@@ -707,15 +707,36 @@
       "code": "revenue_no_intent",
       "target": "/custom-guide/",
       "kind": "funnel",
-      "views": 3,
+      "views": 5,
       "stage": "consideration",
-      "revenueImpact": 4.806
+      "revenueImpact": 5.334
     }
   ],
   "watch": [
     {
       "target": "/seoul-in-april/",
       "kind": "month",
+      "views": 1,
+      "stage": "consideration",
+      "reason": "fewer than 3 reads"
+    },
+    {
+      "target": "/seoul-week-of-2026-11-09/",
+      "kind": "week",
+      "views": 1,
+      "stage": "consideration",
+      "reason": "fewer than 3 reads"
+    },
+    {
+      "target": "/seoul-week-of-2026-11-30/",
+      "kind": "week",
+      "views": 1,
+      "stage": "consideration",
+      "reason": "fewer than 3 reads"
+    },
+    {
+      "target": "/seoul-week-of-2026-12-07/",
+      "kind": "week",
       "views": 1,
       "stage": "consideration",
       "reason": "fewer than 3 reads"
@@ -751,13 +772,13 @@
   ],
   "totals": {
     "paths": 30,
-    "pathsWithViews": 15,
+    "pathsWithViews": 18,
     "pathsWithReads": 6,
-    "clicks": 29,
-    "revenueScore": 56,
-    "activationClicks": 16,
+    "clicks": 34,
+    "revenueScore": 67.5,
+    "activationClicks": 20,
     "considerationClicks": 10,
-    "revenueIntentClicks": 1,
+    "revenueIntentClicks": 2,
     "orderClicks": 0
   },
   "notes": "Views and clicks under /probe-* paths and under the labels probe_* on 2026-11-21 are diagnostic probes, not visitor activity. This site's store was empty before that date, so those records are the baseline.",
@@ -766,7 +787,7 @@
     "moneyStepsMeasured": true,
     "provisional": false,
     "rankBasis": "money-steps",
-    "reason": "1 click reached purchase intent, so the order of work is settled by measured money steps.",
+    "reason": "2 clicks reached purchase intent, so the order of work is settled by measured money steps.",
     "nextStep": "Keep the money steps in view and work on the weakest step of the funnel."
   }
 }

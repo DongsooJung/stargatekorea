@@ -3,13 +3,13 @@
   "rule": "Every page a visitor can land on must offer a next step inside the content, and that step must be measurable. The work is then ranked by money: every click is placed on the money path — read, free plan, paid offer considered, purchase intent — and a finding is worth what it costs to leave that money on the table. The completed order happens in the Korean store and by email, so the last step is external and is never counted here.",
   "dataQuality": "Every analytics read sends the Origin of this site. The service keeps one store per site, so a request without Origin answers with another Stargate site's data. Page views are recorded per path and clicks per path, action and destination. The revenue report reuses those same clicks, so no click is counted twice, and it states whether the data collected so far can settle the ranking at all.",
   "revenue": {
-    "updatedAt": "2026-12-30T00:56:17.145Z",
+    "updatedAt": "2026-12-30T03:32:42.964Z",
     "sufficiency": {
       "canRank": true,
       "moneyStepsMeasured": true,
       "provisional": false,
       "rankBasis": "money-steps",
-      "reason": "1 click reached purchase intent, so the order of work is settled by measured money steps.",
+      "reason": "2 clicks reached purchase intent, so the order of work is settled by measured money steps.",
       "nextStep": "Keep the money steps in view and work on the weakest step of the funnel."
     },
     "steps": [
@@ -23,7 +23,7 @@
       {
         "id": "activation",
         "label": "Free plan used",
-        "clicks": 16,
+        "clicks": 20,
         "weight": 1,
         "external": false
       },
@@ -37,7 +37,7 @@
       {
         "id": "intent",
         "label": "Purchase intent",
-        "clicks": 1,
+        "clicks": 2,
         "weight": 5,
         "external": false
       },
@@ -51,13 +51,13 @@
     ],
     "totals": {
       "paths": 30,
-      "pathsWithViews": 15,
+      "pathsWithViews": 18,
       "pathsWithReads": 6,
-      "clicks": 29,
-      "revenueScore": 56,
-      "activationClicks": 16,
+      "clicks": 34,
+      "revenueScore": 67.5,
+      "activationClicks": 20,
       "considerationClicks": 10,
-      "revenueIntentClicks": 1,
+      "revenueIntentClicks": 2,
       "orderClicks": 0
     }
   },
@@ -66,10 +66,10 @@
       "code": "revenue_no_intent",
       "target": "/custom-guide/",
       "kind": "funnel",
-      "views": 3,
+      "views": 5,
       "stage": "consideration",
-      "revenueImpact": 4.806,
-      "count": 18
+      "revenueImpact": 5.334,
+      "count": 20
     },
     {
       "code": "revenue_no_intent",
@@ -78,50 +78,10 @@
       "views": 3,
       "stage": "consideration",
       "revenueImpact": 4.806,
-      "count": 18
+      "count": 20
     }
   ],
   "iterations": [
-    {
-      "date": "2026-12-24",
-      "pagesInScope": 50,
-      "pagesWithOffer": 50,
-      "pagesMissingOffer": 0,
-      "pagesUnmeasured": 0,
-      "pagesRevenueReady": 50,
-      "openFindings": 0,
-      "repaired": 0,
-      "guideViews": 8,
-      "guideClicks": 8,
-      "guidesWithViews": 4,
-      "guidesWithClicks": 3,
-      "revenueScore": 47,
-      "activationClicks": 16,
-      "considerationClicks": 7,
-      "revenueIntentClicks": 1,
-      "pathsWithReads": 3,
-      "streak": 102
-    },
-    {
-      "date": "2026-12-24",
-      "pagesInScope": 50,
-      "pagesWithOffer": 50,
-      "pagesMissingOffer": 0,
-      "pagesUnmeasured": 0,
-      "pagesRevenueReady": 50,
-      "openFindings": 0,
-      "repaired": 0,
-      "guideViews": 8,
-      "guideClicks": 8,
-      "guidesWithViews": 4,
-      "guidesWithClicks": 3,
-      "revenueScore": 47,
-      "activationClicks": 16,
-      "considerationClicks": 7,
-      "revenueIntentClicks": 1,
-      "pathsWithReads": 3,
-      "streak": 103
-    },
     {
       "date": "2026-12-24",
       "pagesInScope": 51,
@@ -681,9 +641,49 @@
       "revenueIntentClicks": 1,
       "pathsWithReads": 6,
       "streak": 131
+    },
+    {
+      "date": "2026-12-30",
+      "pagesInScope": 58,
+      "pagesWithOffer": 58,
+      "pagesMissingOffer": 0,
+      "pagesUnmeasured": 0,
+      "pagesRevenueReady": 58,
+      "openFindings": 2,
+      "repaired": 0,
+      "guideViews": 19,
+      "guideClicks": 10,
+      "guidesWithViews": 12,
+      "guidesWithClicks": 5,
+      "revenueScore": 67.5,
+      "activationClicks": 20,
+      "considerationClicks": 10,
+      "revenueIntentClicks": 2,
+      "pathsWithReads": 6,
+      "streak": 132
+    },
+    {
+      "date": "2026-12-30",
+      "pagesInScope": 58,
+      "pagesWithOffer": 58,
+      "pagesMissingOffer": 0,
+      "pagesUnmeasured": 0,
+      "pagesRevenueReady": 58,
+      "openFindings": 2,
+      "repaired": 0,
+      "guideViews": 19,
+      "guideClicks": 10,
+      "guidesWithViews": 12,
+      "guidesWithClicks": 5,
+      "revenueScore": 67.5,
+      "activationClicks": 20,
+      "considerationClicks": 10,
+      "revenueIntentClicks": 2,
+      "pathsWithReads": 6,
+      "streak": 133
     }
   ],
   "today": "2026-12-30",
   "repaired": [],
-  "guideMetrics": "2026-12-30T00:56:17.030Z"
+  "guideMetrics": "2026-12-30T03:32:42.810Z"
 }

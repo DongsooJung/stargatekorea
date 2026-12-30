@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T00:56:17.030Z",
+  "updatedAt": "2026-12-30T03:32:42.810Z",
   "origin": "https://www.stargatekorea.net",
   "windowDays": 30,
   "source": "cloudflare",
@@ -142,11 +142,11 @@
     {
       "path": "/seoul-week-of-2026-11-09/",
       "kind": "week",
-      "views": 0,
+      "views": 1,
       "clicks": 0,
       "labels": {},
-      "verdict": "no-data",
-      "action": "collect-data",
+      "verdict": "read-not-acting",
+      "action": "strengthen-offer",
       "mergeCandidate": null
     },
     {
@@ -172,21 +172,21 @@
     {
       "path": "/seoul-week-of-2026-11-30/",
       "kind": "week",
-      "views": 0,
+      "views": 1,
       "clicks": 0,
       "labels": {},
-      "verdict": "no-data",
-      "action": "collect-data",
+      "verdict": "read-not-acting",
+      "action": "strengthen-offer",
       "mergeCandidate": null
     },
     {
       "path": "/seoul-week-of-2026-12-07/",
       "kind": "week",
-      "views": 0,
+      "views": 1,
       "clicks": 0,
       "labels": {},
-      "verdict": "no-data",
-      "action": "collect-data",
+      "verdict": "read-not-acting",
+      "action": "strengthen-offer",
       "mergeCandidate": null
     },
     {
@@ -244,15 +244,15 @@
     {
       "path": "/",
       "kind": "funnel",
-      "views": 56,
-      "clicks": 16,
+      "views": 59,
+      "clicks": 20,
       "labels": {
-        "plan_pdf_download": 4,
+        "plan_pdf_download": 6,
         "checklist_download": 3,
         "plan_download": 3,
+        "plan_print": 3,
         "plan_shared": 3,
         "matched_book_open": 1,
-        "plan_print": 1,
         "route_generated": 1
       },
       "verdict": "working",
@@ -304,10 +304,10 @@
     {
       "path": "/books/",
       "kind": "funnel",
-      "views": 4,
-      "clicks": 2,
+      "views": 5,
+      "clicks": 3,
       "labels": {
-        "book_checkout_open": 1,
+        "book_checkout_open": 2,
         "book_sample_download": 1
       },
       "verdict": "working",
@@ -317,7 +317,7 @@
     {
       "path": "/custom-guide/",
       "kind": "funnel",
-      "views": 3,
+      "views": 5,
       "clicks": 0,
       "labels": {},
       "verdict": "read-not-acting",
@@ -337,9 +337,9 @@
   ],
   "totals": {
     "guides": 22,
-    "guideViews": 16,
+    "guideViews": 19,
     "guideClicks": 10,
-    "guidesWithViews": 9,
+    "guidesWithViews": 12,
     "guidesWithClicks": 5
   }
 }
