@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-30T03:32:42.964Z",
+  "updatedAt": "2026-12-31T03:43:18.680Z",
   "origin": "https://www.stargatekorea.net",
   "windowDays": 30,
   "source": "guide-metrics",
-  "measuredAt": "2026-12-30T03:32:42.810Z",
+  "measuredAt": "2026-12-31T03:43:18.527Z",
   "rule": "A page is judged by money, not by traffic. Every click is placed on the money path — read, free plan, paid offer considered, purchase intent, order — and a page is a finding when it was read often enough to trust the reading and produced no step toward money. The completed order happens in the Korean store and by email, so the last step is external and is never counted here.",
   "dataQuality": "Every analytics read sends the Origin of this site. The service keeps one store per site, so a request without Origin answers with another Stargate site's data. This report reuses the views and click labels already collected for the guides, so no click is counted twice. Page views are recorded per path and clicks per path, action and destination.",
   "stages": [
@@ -473,7 +473,7 @@
     {
       "path": "/",
       "kind": "funnel",
-      "views": 59,
+      "views": 60,
       "clicks": 20,
       "stageClicks": {
         "attention": 0,
@@ -624,7 +624,7 @@
     }
   ],
   "funnel": {
-    "views": 93,
+    "views": 94,
     "clicks": 34,
     "revenueScore": 67.5,
     "stageClicks": {
